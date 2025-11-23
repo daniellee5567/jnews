@@ -1,0 +1,534 @@
+/* Erphpdown购买按钮小工具样式 */
+
+.erphpdown-purchase-widget {
+    background: #fff;
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 已购买状态样式 */
+.purchased-status {
+    text-align: center;
+}
+
+.status-icon {
+    color: #28a745;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.status-text h4 {
+    color: #28a745;
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.status-text p {
+    color: #6c757d;
+    margin: 0 0 20px 0;
+    font-size: 14px;
+}
+
+/* 下载按钮样式 */
+.download-buttons {
+    margin-top: 20px;
+}
+
+.download-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-download:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-download i {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+/* 未购买状态样式 */
+.purchase-status {
+    text-align: center;
+}
+
+/* 价格信息样式 */
+.price-info {
+    margin-bottom: 20px;
+}
+
+.price-label {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* 单价格样式 */
+.single-price {
+    text-align: center;
+}
+
+.price-value {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+.currency {
+    font-size: 16px;
+    color: #6c757d;
+    margin-right: 2px;
+}
+
+.amount {
+    font-size: 32px;
+    font-weight: 700;
+    color: #e74c3c;
+}
+
+.price-name {
+    font-size: 14px;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+/* 多价格样式 */
+.multi-price {
+    text-align: left;
+}
+
+.price-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.price-option {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #fff;
+}
+
+.price-option:hover {
+    border-color: #667eea;
+    background: #f8f9ff;
+}
+
+.price-option input[type="radio"] {
+    margin-right: 15px;
+    transform: scale(1.2);
+}
+
+.price-option input[type="radio"]:checked + .option-content {
+    color: #667eea;
+}
+
+.price-option:has(input:checked),
+.price-option.selected {
+    border-color: #667eea;
+    background: #f8f9ff;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.price-option input[type="radio"]:checked + .option-content {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.option-content {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.option-name {
+    font-weight: 500;
+    color: #333;
+}
+
+.option-price {
+    font-weight: 700;
+    color: #e74c3c;
+    font-size: 16px;
+}
+
+/* 购买按钮样式 */
+.purchase-actions {
+    margin-top: 20px;
+}
+
+.btn-purchase {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 200px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-purchase:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+}
+
+.btn-purchase:active {
+    transform: translateY(0);
+}
+
+.btn-purchase i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.btn-text {
+    margin-right: 8px;
+}
+
+.btn-price {
+    background: rgba(255,255,255,0.2);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* 登录提示样式 */
+.login-required {
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.login-required p {
+    margin: 0 0 15px 0;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    background: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+.btn-primary i {
+    margin-right: 8px;
+}
+
+/* VIP折扣信息 */
+.vip-discount-info {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    border-radius: 6px;
+    font-size: 13px;
+    color: #8b6914;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vip-discount-info i {
+    margin-right: 6px;
+    color: #ff6b35;
+}
+
+/* 无下载链接样式 */
+.no-download {
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .erphpdown-purchase-widget {
+        margin: 15px 0;
+        padding: 15px;
+    }
+    
+    .price-options {
+        gap: 8px;
+    }
+    
+    .price-option {
+        padding: 12px;
+    }
+    
+    .btn-purchase {
+        min-width: 100%;
+        padding: 12px 20px;
+    }
+    
+    .download-links {
+        gap: 8px;
+    }
+    
+    .btn-download {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* 加载状态 */
+.btn-purchase.loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.btn-purchase.loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    margin: auto;
+    border: 2px solid transparent;
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 成功状态 */
+.purchase-success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.purchase-success i {
+    margin-right: 8px;
+    color: #28a745;
+}
+
+/* 错误状态 */
+.purchase-error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.purchase-error i {
+    margin-right: 8px;
+    color: #dc3545;
+}
+
+/* Erphpdown按钮美化样式 - 使用新的CSS类名 */
+
+/* 购买按钮 - 独占一行 */
+.wpcom-erphpdown-buy {
+    display: block !important;
+    width: 100% !important;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%) !important;
+    color: #ffffff !important;
+    padding: 15px 30px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4) !important;
+    border: none !important;
+    cursor: pointer !important;
+    margin: 10px 0 !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wpcom-erphpdown-buy::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent) !important;
+    transition: left 0.5s !important;
+}
+
+.wpcom-erphpdown-buy:hover::before {
+    left: 100% !important;
+}
+
+.wpcom-erphpdown-buy:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.wpcom-erphpdown-buy::after {
+    content: '🛒' !important;
+    margin-left: 8px !important;
+    font-size: 18px !important;
+}
+
+/* VIP升级按钮 - 独占一行 */
+.wpcom-erphpdown-vip {
+    display: block !important;
+    width: 100% !important;
+    background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%) !important;
+    color: #ffffff !important;
+    padding: 15px 30px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(78, 205, 196, 0.4) !important;
+    margin: 10px 0 !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wpcom-erphpdown-vip::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent) !important;
+    transition: left 0.5s !important;
+}
+
+.wpcom-erphpdown-vip:hover::before {
+    left: 100% !important;
+}
+
+.wpcom-erphpdown-vip:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(78, 205, 196, 0.6) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.wpcom-erphpdown-vip::after {
+    content: '👑' !important;
+    margin-left: 8px !important;
+    font-size: 18px !important;
+}
+
+/* 登录提示链接 - 独占一行 */
+.wpcom-erphpdown-login {
+    display: block !important;
+    width: 100% !important;
+    background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%) !important;
+    color: #ffffff !important;
+    padding: 15px 30px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(243, 156, 18, 0.4) !important;
+    margin: 10px 0 !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wpcom-erphpdown-login::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent) !important;
+    transition: left 0.5s !important;
+}
+
+.wpcom-erphpdown-login:hover::before {
+    left: 100% !important;
+}
+
+.wpcom-erphpdown-login:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(243, 156, 18, 0.6) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.wpcom-erphpdown-login::after {
+    content: '🔑' !important;
+    margin-left: 8px !important;
+    font-size: 18px !important;
+}

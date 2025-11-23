@@ -1,0 +1,150 @@
+/* Erphpdown按钮美化样式 - 使用新的CSS类名 */
+
+/* 购买按钮 - 独占一行 */
+.wpcom-erphpdown-buy {
+    display: block !important;
+    width: 100% !important;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%) !important;
+    color: #ffffff !important;
+    padding: 15px 30px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4) !important;
+    border: none !important;
+    cursor: pointer !important;
+    margin: 10px 0 !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wpcom-erphpdown-buy::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent) !important;
+    transition: left 0.5s !important;
+}
+
+.wpcom-erphpdown-buy:hover::before {
+    left: 100% !important;
+}
+
+.wpcom-erphpdown-buy:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.wpcom-erphpdown-buy::after {
+    content: '🛒' !important;
+    margin-left: 8px !important;
+    font-size: 18px !important;
+}
+
+/* VIP升级按钮 - 独占一行 */
+.wpcom-erphpdown-vip {
+    display: block !important;
+    width: 100% !important;
+    background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%) !important;
+    color: #ffffff !important;
+    padding: 15px 30px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(78, 205, 196, 0.4) !important;
+    margin: 10px 0 !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wpcom-erphpdown-vip::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent) !important;
+    transition: left 0.5s !important;
+}
+
+.wpcom-erphpdown-vip:hover::before {
+    left: 100% !important;
+}
+
+.wpcom-erphpdown-vip:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(78, 205, 196, 0.6) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.wpcom-erphpdown-vip::after {
+    content: '👑' !important;
+    margin-left: 8px !important;
+    font-size: 18px !important;
+}
+
+/* 登录提示链接 - 独占一行 */
+.wpcom-erphpdown-login {
+    display: block !important;
+    width: 100% !important;
+    background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%) !important;
+    color: #ffffff !important;
+    padding: 15px 30px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(243, 156, 18, 0.4) !important;
+    margin: 10px 0 !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wpcom-erphpdown-login::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent) !important;
+    transition: left 0.5s !important;
+}
+
+.wpcom-erphpdown-login:hover::before {
+    left: 100% !important;
+}
+
+.wpcom-erphpdown-login:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(243, 156, 18, 0.6) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.wpcom-erphpdown-login::after {
+    content: '🔑' !important;
+    margin-left: 8px !important;
+    font-size: 18px !important;
+}
